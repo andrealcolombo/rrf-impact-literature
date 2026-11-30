@@ -99,7 +99,10 @@ def write_markdown(ws):
         out += [f"## {typ} ({len(groups[typ])})", "",
                 "| Title | Author(s) | Year | Journal / series | Scope | Main conclusions |",
                 "|---|---|---|---|---|---|"]
-        for r in sorted(groups[typ], key=lambda r: str(r[idx["Year"]] or ""), reverse=True):
+        def year_num(r):
+            m = re.search(r"\d{4}", str(r[idx["Year"]] or ""))
+            return int(m.group()) if m else 0
+        for r in sorted(groups[typ], key=year_num, reverse=True):
             link = cell(r, "Link")
             title = f"[{cell(r, 'Title')}]({link})" if link else cell(r, "Title")
             out.append(f"| {title} | {cell(r, 'Author(s)')} | {cell(r, 'Year')} | "
