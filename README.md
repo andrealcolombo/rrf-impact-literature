@@ -2,7 +2,7 @@
 
 A running inventory of studies that analyse the **impact of the Recovery and Resilience Facility (RRF)**. It covers both cross-country and country-specific work, for all 27 member states and in all EU languages.
 
-It is updated automatically every Friday morning (Paris time). Each update adds only new items. Existing rows, including your edits, are never changed or deleted.
+It is updated automatically every Monday morning (Paris time). Each update adds only new items. Existing rows, including your edits, are never changed or deleted.
 
 ## Files
 
@@ -37,6 +37,6 @@ The repo stores links (DOI where possible), not PDFs. Most journal articles are 
 ## Editing the table (colleagues)
 
 - To edit, download the `.xlsx` file, change it and upload it again (*Add file → Upload files*). Commit straight to `main`.
-- **Avoid editing on Friday between 06:30 and 08:00 (Paris time)**, while the update runs. Excel files can't be merged, so two simultaneous edits would overwrite each other.
+- **Avoid editing on Monday between 06:30 and 08:00 (Paris time)**, while the update runs. Excel files can't be merged, so two simultaneous edits would overwrite each other.
 - You can freely edit cells, add rows, or add your own columns. The update keeps all of them.
 - Use the *Colleague notes* column for comments.
